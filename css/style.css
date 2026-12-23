@@ -1,0 +1,144 @@
+/* nunito-vietnamese-wght-normal */
+@font-face {
+  font-family: 'Nunito Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 1000;
+  src: url(../assets/fonts/nunito-vietnamese-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* nunito-latin-ext-wght-normal */
+@font-face {
+  font-family: 'Nunito Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 1000;
+  src: url(../assets/fonts/nunito-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* nunito-latin-wght-normal */
+@font-face {
+  font-family: 'Nunito Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 1000;
+  src: url(../assets/fonts/nunito-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}@font-face{font-family:Lilita;src:url(../assets/fonts/lilita-one-latin-400-normal.woff2);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#081637;color:white;font:700 16px/1.55 'Nunito Variable',sans-serif;--mint:#57ebf9}
+.wrap{width:min(84%,1200px);margin:auto}
+header,footer{background:#05112e}
+.bar,nav,.brand,button,.pill,.genre,.actions,.devices{display:flex;align-items:center;gap:10px}
+.bar{height:84px;gap:26px;position:relative;z-index:2}
+.brand{font-weight:1000;font-size:22px;letter-spacing:-.7px;gap:5px;margin-right:auto}
+.brand img{margin-right:6px}
+b,strong,a:hover,nav a:first-child,#email,button:hover,[aria-pressed=true]{color:var(--mint)}
+nav{gap:36px;margin-right:auto}
+nav a:last-child,#menu{display:none}
+a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}
+button{background:none;border:0;padding:0}
+.langs{position:relative}
+#language{gap:6px}
+#choices,nav.open{position:absolute;top:calc(100% + 12px);right:0;background:#102755;border:1px solid #37578a;padding:16px;border-radius:16px;box-shadow:0 10px 30px #02102a}
+#choices button{padding:6px;white-space:nowrap}
+.pill{display:inline-flex;justify-content:center;border:1.5px solid #96c3f3a1;border-radius:50px;padding:15px 28px;background:#11296499;font-weight:900;font-size:18px;transition:.2s}
+.pill:hover{transform:translateY(-3px);border-color:var(--mint)}
+.contact{font-size:16px;padding:10px 22px;color:var(--mint);border-color:#50d6f5;background:#12335666}
+#game{position:relative;background:#041757 url(../assets/images/ocean.webp) center center/cover no-repeat}
+.hero{height:clamp(550px,44vw,830px);display:flex;flex-direction:column;justify-content:center;padding-bottom:3%}
+.genre,strong{text-transform:uppercase;letter-spacing:3px;color:var(--mint);font-size:14px;font-weight:1000}
+.genre{gap:5px}
+i{display:block;width:16px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 20%,white 2%,transparent 16%),radial-gradient(circle at 50% 37%,#9dfaff,#00c5fa 50%,#0053d6 68%,#31ecff 73%);box-shadow:inset 0 0 2px white,0 3px 6px #00124b88}
+i+i{filter:hue-rotate(115deg)}
+i:nth-child(3){filter:hue-rotate(207deg);margin-right:10px}
+h1{font:400 clamp(82px,8.7vw,132px)/1.1 Lilita,sans-serif;margin:16px 0 24px;transform:rotate(-3deg);width:max-content;letter-spacing:-.035em;text-shadow:0 4px #aadeff,0 8px #3375dc,0 12px #041754,0 16px 20px #010c4a}
+em{color:#ffdc44;font-style:normal;text-shadow:0 4px #ffa113,0 8px #c85908,0 12px #041754,0 16px 20px #010c4a}
+p{color:#bbcfea;font-size:18px;font-weight:600}
+.hero p{font-size:clamp(18px,1.45vw,23px);color:#e3f1ff;max-width:min(43%,23em);margin:0}
+.actions{gap:18px;margin:32px 0 26px}
+.play,.play:hover{background:linear-gradient(#ffe869,#ffba19);box-shadow:inset 0 2px 1px #fff695,0 5px #e9820c,0 10px 26px #00114188;color:#081941;padding:15px 37px;border:none;font-size:21px;font-weight:1000}
+.devices{font-size:14px;color:#c4dcff}
+.wave{position:absolute;bottom:-1px;width:100%;height:clamp(38px,5vw,95px)}
+#guide,#contact{text-align:center;padding:50px 0}
+h2{font-size:clamp(32px,3.4vw,52px);font-weight:1000;letter-spacing:-1.5px;line-height:1.15;margin:12px 0}
+#guide h2{font-size:26px;color:#54eafa}
+#guide span{font-size:clamp(32px,3.4vw,52px);vertical-align:middle;color:white;margin:0 16px}
+.cards,#studio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+article{position:relative;padding:32px 24px 18px;border-radius:26px;border:1px solid #22538e;background:radial-gradient(ellipse at top,#124884,#0c204a 74%)}
+article:nth-child(2){background:radial-gradient(ellipse at top,#4f328e,#151e49 74%);border-color:#493881}
+article:last-child{background:radial-gradient(ellipse at top,#0b575f,#082344 74%);border-color:#186273}
+small{position:absolute;left:22px;top:18px;color:#ffffff94;font-size:18px}
+.art{position:relative;width:110px;height:95px;margin:auto}
+.art i{position:absolute;width:52px;bottom:0;left:8px}
+.a1 i+i{width:9px;bottom:54px;left:55px;filter:none;box-shadow:12px -13px white,24px -26px white}
+.a1 i:last-child{bottom:45px;left:82px;width:23px;border-radius:0;background:none;border:solid white;border-width:5px 5px 0 0;transform:translate(15px,-26px);box-shadow:none}
+.a2 i{filter:hue-rotate(119deg)}
+.a2 i+i{left:55px}
+.a2 i:last-child,.a3 i:last-child{left:32px;bottom:40px}
+.a3 i{filter:hue-rotate(264deg);width:42px;left:0}
+.a3 i+i{left:67px;bottom:15px}
+.a3 i:last-child{bottom:53px}
+h3{font-size:24px;margin:18px 0 0;font-weight:1000}
+article p{font-size:16px;margin-top:8px}
+#studio{grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:40px 0 90px}
+#studio img,dialog img{width:100%;display:block;border-radius:24px}
+#contact{background:#102653;padding-inline:5%}
+#copy{display:inline-flex;vertical-align:middle;margin-left:10px}
+#notice{height:26px}
+footer .bar{font-size:14px;color:#c2d1ec}
+footer a:first-child{margin-left:auto}
+dialog{border:none;padding:0;width:min(94%,950px);background:none;color:white}
+dialog::backdrop{background:#020921df}
+dialog button{position:absolute;right:12px;top:12px;background:#163471;border-radius:50%;font-size:28px;width:44px;justify-content:center}
+.paper{max-width:740px;padding:64px 0}
+.paper h2{margin:30px 0}
+.paper a{color:var(--mint);overflow-wrap:anywhere}
+@media(max-width:1020px){
+.wrap{width:90%}
+nav,.contact{display:none}
+#menu,nav.open,nav.open a:last-child{display:flex}
+nav.open{flex-direction:column;gap:14px;top:90%;padding:24px}
+#game{background-position:56% center}
+.actions{gap:12px}
+.pill{padding:13px 21px}
+.cards{gap:12px}
+article{padding-inline:12px}
+}
+@media(max-width:760px){
+.bar{height:68px;gap:14px}
+.brand{font-size:17px}
+.brand img{width:34px;height:34px;margin:0}
+#language svg:last-child{display:none}
+#game{background:linear-gradient(transparent 34%,#041858 50%,#092565),url(../assets/images/ocean.webp) 91% top/auto 52% no-repeat}
+.hero{height:auto;text-align:center;align-items:center;padding:315px 0 76px}
+.hero p{max-width:385px;font-size:17px}
+h1{font-size:min(17vw,88px);margin:9px 0 20px}
+.genre{font-size:12px}
+.actions{margin:22px 0}
+.devices{font-size:12px;gap:6px}
+.cards,#studio{grid-template-columns:1fr;gap:18px}
+#guide{padding:28px 0}
+#studio{margin-top:0;padding-bottom:55px}
+footer .bar{flex-wrap:wrap;justify-content:center;height:auto;padding:25px 0}
+footer a:first-child{margin:0}
+.pill{font-size:16px;padding:13px 18px}
+}
+@media(max-width:385px){.brand b{display:none}.pill{padding:12px}.bar{gap:10px}}
+.player{height:100vh;height:100dvh;display:flex;flex-direction:column}
+.tools{display:flex;justify-content:space-between;padding:14px 4%;font-size:14px}
+#stage{position:relative;flex:1;background:#05112e}
+canvas,#loader{position:absolute;inset:0;width:100%;height:100%;touch-action:none;outline:none}
+#loader:not([hidden]){display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;text-align:center;background:#081637}
+progress{accent-color:var(--mint)}
+#error a{color:var(--mint)}
+@media(min-width:761px) and (max-width:1120px){
+#game{background-position:42% center;background-image:linear-gradient(90deg,#041757 0%,transparent 60%),url(../assets/images/ocean.webp)}
+h1{font-size:8.8vw}
+.hero p{max-width:41%}
+}
+@media(min-width:700px) and (max-width:760px){
+#game{background-size:auto,100% auto}
+}
